@@ -1,2 +1,3 @@
-# bahth2-english
-Food as a Historical Archive - an English research project in five parts, with English narration
+Food as a Historical Archive
+
+English research project, five parts, with English narration.
